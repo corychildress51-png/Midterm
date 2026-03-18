@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f2;
+    color: #222;
+}
+
+.hero {
+    background-color: #a8b8aa;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.logo {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.hero h1 {
+    margin: 10px 0;
+    font-size: 56px;
+    color: #111;
+}
+
+.hero h2 {
+    margin: 10px 0;
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: white;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.menu-section {
+    margin-bottom: 50px;
+}
+
+.menu-section h3 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #2f4f3a;
+    background-color: white;
+    padding: 18px;
+    border-radius: 4px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+th {
+    background-color: #6f8f72;
+    color: white;
+    padding: 16px;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid #dddddd;
+    font-size: 16px;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f1f1;
+}
+
+td:first-child {
+    font-weight: bold;
+    width: 22%;
+}
+
+td:nth-child(2) {
+    width: 38%;
+}
+
+td:nth-child(3),
+td:nth-child(4),
+td:nth-child(5) {
+    text-align: center;
+    font-weight: bold;
+    color: #3b5f44;
+}
+
+.flavor-box {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.flavor-box h3 {
+    text-align: center;
+    color: #2f4f3a;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+footer {
+    text-align: center;
+    background-color: #e5e5e5;
+    padding: 30px 20px;
+    font-size: 16px;
+}
